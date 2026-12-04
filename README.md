@@ -1,6 +1,17 @@
 # 🧊 智能冰箱厨师 · FridgeChef
+
+![React 19](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)
+![TypeScript 6](https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript&logoColor=white)
+![Vite 8](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)
+![Tailwind CSS 4](https://img.shields.io/badge/Tailwind-4-06b6d4?logo=tailwindcss&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-offline--first-10b981)
+![Android](https://img.shields.io/badge/Android-Capacitor%208-3ddc84?logo=android&logoColor=white)
+![License MIT](https://img.shields.io/badge/license-MIT-10b981)
+
 > **把冰箱里的食材，变成今晚的一桌菜。**
 > 一个会「看库存、记保质期、按体检指标点菜、记一日三餐、算营养」的中文智能冰箱管家 —— 支持一句话录入食材，能装成 PWA，也能打包成 Android App。
+
+---
 
 ## 📖 简介
 
